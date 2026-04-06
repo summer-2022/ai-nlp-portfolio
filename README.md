@@ -119,6 +119,24 @@ Models explored:
 
 ---
 
+# Notes
+
+Experiments are implemented primarily in **Jupyter notebooks**.
+
+Each project folder contains:
+
+- experiment notebooks  
+- project-specific README documentation  
+- experiment reports (PDF)  
+- optional output files generated during experiments  
+
+Some datasets used in these projects are **private or restricted and cannot be publicly shared**.
+
+Please refer to the **README inside each project folder** for details about the experiments and methodology.
+
+
+---
+
 # Repository Structure
 
 ```
@@ -149,19 +167,3 @@ ai-nlp-portfolio
     └── report_short_answer_grading.pdf
 
 
----
-
-# Notes
-
-Experiments are implemented primarily in **Jupyter notebooks**.
-
-Each project folder contains:
-
-- experiment notebooks  
-- project-specific README documentation  
-- experiment reports (PDF)  
-- optional output files generated during experiments  
-
-Some datasets used in these projects are **private or restricted and cannot be publicly shared**.
-
-Please refer to the **README inside each project folder** for details about the experiments and methodology.
