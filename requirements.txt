@@ -1,0 +1,11 @@
+torch
+transformers
+sentence-transformers
+openai
+faiss-cpu
+scikit-learn
+nltk
+gensim
+matplotlib
+wordcloud
+tqdm
